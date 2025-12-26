@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Article Evaluator</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Article Evaluator</h1>
+      <p>Paste a news article or long-form content into the box and click <strong>Evaluate</strong>.</p>
+      <textarea id="article" placeholder="Paste article here..." rows="12"></textarea>
+      <button id="evaluate">Evaluate</button>
+
+      <div id="status" class="status"></div>
+
+      <div id="results" class="results" style="display:none;">
+        <h2>Stage-wise results</h2>
+        <div id="stages"></div>
+
+        <hr />
+        <h2>Summary</h2>
+        <div id="summary"></div>
+      </div>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background: #f7f7fb; color: #111; }
+.container { max-width: 900px; margin: 40px auto; padding: 24px; background: white; border-radius: 8px; box-shadow: 0 6px 18px rgba(12,20,30,0.06); }
+textarea { width: 100%; font-size: 14px; padding: 12px; border-radius: 6px; border: 1px solid #ddd; }
+button { margin-top: 12px; padding: 10px 16px; border-radius: 6px; background: #2563eb; color: white; border: none; cursor: pointer; }
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+.status { margin-top: 12px; }
+.stage { border: 1px solid #eee; padding: 12px; margin: 8px 0; border-radius: 6px; }
+.stage h3 { margin: 0 0 6px 0; }
+.score { font-weight: 700; }
+.summary-card { padding: 12px; border-radius: 8px; background: #f1f5f9; }
+.badge { display: inline-block; padding: 6px 8px; border-radius: 6px; font-weight: 700; }
+.badge.green { background: #ecfdf5; color: #065f46; }
+.badge.red { background: #fff7f7; color: #7f1d1d; }
+.badge.yellow { background: #fffbe6; color: #a16207; }
